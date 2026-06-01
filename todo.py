@@ -1,13 +1,6 @@
 tasks = []
 
-# Load tasks from file
-try:
-    f = open("todo.txt", "r")
-    for line in f:
-        tasks.append(line.strip())
-    f.close()
-except FileNotFoundError:
-    pass
+f = open("todo.txt", "r")
 
 while True:
     print("\n1. Add Task")
